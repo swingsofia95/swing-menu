@@ -40,13 +40,13 @@ window.SWING_MENU = {
         {
           title: "Long & Loud",
           items: [
-            { name: "Gin & Tonic", price: 7, desc: "House gin, Thomas Henry tonic. Other gins: +4." },
+            { name: "Gin & Tonic", price: 7, desc: "House gin, Schweppes tonic. Other gins: +4." },
             { name: "Moscow Mule", price: 8, desc: "Finlandia, ginger beer, fresh lime, mint." },
             { name: "Caribbean Mule", price: 10, desc: "Bumbu rum, ginger beer, fresh lime, mint.", pick: true },
-            { name: "Cuba Libre", price: 8, desc: "Bumbu rum, Coca-Cola, fresh lime." },
+            { name: "Cuba Libre", price: 9, desc: "Bumbu rum, Coca-Cola, fresh lime." },
             { name: "Paloma", price: 9, desc: "Olmeca, Thomas Henry pink grapefruit, lime." },
             { name: "Dark 'n' Stormy", price: 9, desc: "Sailor Jerry, ginger beer, fresh lime." },
-            { name: "Skinny Bitch", price: 6, desc: "Vodka, soda, fresh lemon. Nothing else." }
+            { name: "Skinny Bitch", price: 7, desc: "Vodka, soda, fresh lemon. Nothing else." }
           ]
         }
       ]
