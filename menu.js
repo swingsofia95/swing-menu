@@ -11,7 +11,7 @@
 window.SWING_MENU = {
   venue: "SWING",
   currency: "EUR",
-  updated: "2026-11-17",
+  updated: "2026-12-22",
   tagline: "The oldest standing jazz & rock stage in town",
   taglineSub: "(still here, folks)",
 
@@ -61,9 +61,9 @@ window.SWING_MENU = {
         {
           title: "Irish",
           items: [
-            { name: "Jameson", price: 3.5 },
-            { name: "Jameson Black Barrel", price: 5 },
-            { name: "Jameson Crested", price: 5 },
+            { name: "Jameson", price: 4 },
+            { name: "Jameson Black Barrel", price: 5.5 },
+            { name: "Jameson Crested", price: 5.5 },
             { name: "Jameson Single Pot Still", price: 6.5 },
             { name: "Jameson 18 Year Old", price: 15 }
           ]
@@ -71,11 +71,11 @@ window.SWING_MENU = {
         {
           title: "Scotch",
           items: [
-            { name: "Cutty Sark", price: 3.5 },
-            { name: "Chivas Regal 12", price: 5 },
-            { name: "The Deacon", price: 6 },
+            { name: "Cutty Sark", price: 4 },
+            { name: "Chivas Regal 12", price: 5.5 },
             { name: "Glen Scotia", price: 6 },
-            { name: "The Glenlivet 12", price: 7 },
+            { name: "The Deacon", price: 6.5 },
+            { name: "The Glenlivet 12", price: 7.5 },
             { name: "Dimple", price: 8 },
             { name: "Glenfiddich 12", price: 8 },
             { name: "Cardhu", price: 10 },
@@ -109,9 +109,8 @@ window.SWING_MENU = {
       groups: [
         {
           items: [
-            { name: "Absolut", price: 3.5 },
-            { name: "Finlandia", price: 3.5 },
-            { name: "Ostoya", price: 5 },
+            { name: "Finlandia", price: 4 },
+            { name: "Ostoya", price: 5.5 },
             { name: "Grey Goose", price: 6 }
           ]
         }
@@ -124,12 +123,11 @@ window.SWING_MENU = {
       groups: [
         {
           items: [
-            { name: "Beefeater", price: 3.5 },
-            { name: "Larios", price: 3.5 },
-            { name: "Larios Rosé", price: 3.5 },
+            { name: "Beefeater", price: 4 },
+            { name: "Larios", price: 4 },
+            { name: "Larios Rosé", price: 4 },
             { name: "Roku", price: 5 },
-            { name: "Malfy", price: 6 },
-            { name: "Monkey 47", price: 8.5 }
+            { name: "Malfy", price: 6 }
           ]
         }
       ]
@@ -142,7 +140,7 @@ window.SWING_MENU = {
         {
           items: [
             { name: "Sailor Jerry", price: 5 },
-            { name: "Bumbu Cream", price: 6 },
+            { name: "Bumbu Cream", price: 7 },
             { name: "Bumbu Original", price: 7 },
             { name: "Bumbu XO", price: 8 },
             { name: "Zacapa Centenario XO", price: 20 }
@@ -174,8 +172,8 @@ window.SWING_MENU = {
       groups: [
         {
           items: [
-            { name: "Aperol", price: 4 },
-            { name: "Martini Dry · Bianco · Rosso", price: 4 },
+            { name: "Aperol", price: 4.5 },
+            { name: "Martini Dry · Bianco · Rosso", price: 4.5 },
             { name: "Campari", price: 6 },
             { name: "Italicus", price: 7 },
             { name: "Carpano Antica Formula", price: 8 }
@@ -191,7 +189,7 @@ window.SWING_MENU = {
         {
           items: [
             { name: "Limoncello Ramazzotti", price: 3 },
-            { name: "Baileys", price: 3.5 },
+            { name: "Baileys", price: 4 },
             { name: "Jägermeister", price: 4 },
             { name: "Pernod", price: 4 },
             { name: "Fernet-Branca · Branca Menta", price: 4 },
@@ -305,7 +303,7 @@ window.SWING_MENU = {
       groups: [
         {
           items: [
-            { name: "Coffee", price: 2.5 },
+            { name: "Coffee", price: 3 },
             { name: "Tea", price: 3 }
           ]
         }
